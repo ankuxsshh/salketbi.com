@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Services | SALKETBI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <script src="js/scrolltotop.js" defer></script>
+    <script src="js/services.js" defer></script>
+    <script src="js/toggle.js"></script>
+    <script src="js/button.js" defer></script>
+    <style>
+        /* Fixed Contact Icons */
+        .fixed-contact-icons {
+            position: fixed !important;
+            right: 0px !important;
+            bottom: 0% !important;
+            transform: translateY(-50%) !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 10px !important;
+            z-index: 9999 !important;
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 0%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .whatsapp-icon {
+            background: #25D366;
+        }
+
+        .whatsapp-icon:hover {
+            background: #1da851;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .call-icon {
+            background: #ffffff;
+        }
+
+        .call-icon:hover {
+            background: #333333;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-icon i {
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Contact Icons -->
+    <div class="fixed-contact-icons">
+        <a href="https://wa.me/971508981112" class="contact-icon whatsapp-icon" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+971508981112" class="contact-icon call-icon" aria-label="Call Us">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span onclick="window.location.href='tel:+971508981112'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 50898 1112
+                </span>
+                <span onclick="window.location.href='tel:+97145484741'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 4548 4741
+                </span>
+                <span onclick="window.location.href='mailto:info@salketbi.com'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                    info@salketbi.com
+                </span>
+            </div>
+
+            <div onclick="window.open('https://www.google.com/maps/place/Lawyer+SALMA+ALKETBI+Advocates+%26+Legal+Consultants+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%A9+%D8%B3%D9%84%D9%85%D9%89+%D8%A7%D9%84%D9%83%D8%AA%D8%A8%D9%8A+%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9+%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%E2%80%AD/@25.240876,55.3063311,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f43003fe089d7:0x209d084fcf34f6c!8m2!3d25.2408711!4d55.308906!16s%2Fg%2F11vrry8fxd?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D', '_blank');"
+                style="cursor: pointer;" class="location">
+                <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                Pyramid Centre- OFFICE No 314 - 65 Umm Hureir Road - Oud Metha - Dubai
+            </div>
+
+            <!-- Language Switcher Button -->
+            <div class="language-switcher">
+                <button class="lang-btn" id="langSwitch">
+                    <span class="lang-text">العربية</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="../images/logo.png" alt="SALKETBI Law Firm Logo">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav-wrapper">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li class="active"><a href="legalservices.html">Legal Services</a></li>
+                    <li><a href="legalteam.html">Legal Team</a></li>
+                    <li><a href="contactus.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Us Content -->
+    <div class="about-page-container">
+        <div class="about-page-wrapper">
+            <!-- Hero Header -->
+            <header class="about-hero-banner">
+                <h1 class="about-hero-heading">Legal Services</h1>
+                <p class="about-hero-breadcrumbs">
+                    <a href="/" class="about-breadcrumb-item">Home</a>
+                    <span>» Legal Services</span>
+                </p>
+            </header>
+        </div>
+    </div>
+
+    <!-- Legal Services Section -->
+    <section class="legal-services-section">
+        <div class="legal-section-header">
+            <h2 class="legal-section-title">OUR LEGAL SERVICES</h2>
+            <p class="legal-section-description">
+                At Salma AlKetbi Advocates & Legal Consultants, we provide a full spectrum of legal services covering
+                all branches of law in the UAE, led by a team of seasoned lawyers and consultants with deep expertise in
+                both local and international legal systems. We are committed to delivering professional, practical, and
+                result-driven legal solutions.
+            </p>
+        </div>
+
+        <div class="legal-cards-grid">
+            <!-- Card 1: General & Traditional Laws -->
+            <div class="legal-service-card">
+                <div class="legal-card-image-container">
+                    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80"
+                        alt="General & Traditional Laws" class="legal-card-image">
+                    <div class="legal-card-heading">
+                        <h3 class="legal-card-title">General & Traditional Laws</h3>
+                        <div class="legal-title-underline"></div>
+                    </div>
+                    <div class="legal-card-overlay">
+                        <p class="legal-card-description">
+                            Comprehensive legal services covering Civil, Commercial, Family, Labor, Criminal,
+                            Administrative, Maritime & Aviation, Insurance, and Intellectual Property Law across
+                            all UAE courts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Commercial & Investment Laws -->
+            <div class="legal-service-card">
+                <div class="legal-card-image-container">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
+                        alt="Commercial & Investment Laws" class="legal-card-image">
+                    <div class="legal-card-heading">
+                        <h3 class="legal-card-title">Commercial & Investment Laws</h3>
+                        <div class="legal-title-underline"></div>
+                    </div>
+                    <div class="legal-card-overlay">
+                        <p class="legal-card-description">
+                            Expert guidance in Corporate Law, Foreign Investment, Banking & Finance, Real Estate
+                            & Construction, Arbitration, and Tax Law for businesses and investors in the UAE
+                            market.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Digital & Modern Laws -->
+            <div class="legal-service-card">
+                <div class="legal-card-image-container">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+                        alt="Digital & Modern Laws" class="legal-card-image">
+                    <div class="legal-card-heading">
+                        <h3 class="legal-card-title">Digital & Modern Laws</h3>
+                        <div class="legal-title-underline"></div>
+                    </div>
+                    <div class="legal-card-overlay">
+                        <p class="legal-card-description">
+                            Cutting-edge legal services in Cybercrime, AI, Data Protection, FinTech, Blockchain,
+                            E-Commerce, Cybersecurity, and Digital Media Law – protecting your digital future
+                            with modern expertise.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail Wrapper -->
+    <div class="services-detail-wrapper">
+        <!-- General & Traditional Laws Section -->
+        <section id="general-traditional" class="horizontal-scroll-section">
+            <div class="section-header">
+                <h3 class="section-title">GENERAL & TRADITIONAL LAWS</h3>
+            </div>
+
+            <div class="scroll-container">
+                <button class="scroll-button prev" aria-label="Scroll left">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="cards-wrapper" id="general-traditional-cards">
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=400&q=80"
+                                alt="Civil Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Civil Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Contracts, compensation, liability, debts, real estate disputes, enforcement, and
+                                    rights protection.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&q=80"
+                                alt="Commercial Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Commercial Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Companies, agencies, bankruptcy, partnerships, commercial arbitration, and trade
+                                    disputes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400&q=80"
+                                alt="Family & Personal Status Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Family & Personal Status Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Marriage, divorce, custody, alimony, inheritance, and wills.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=80"
+                                alt="Labor Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Labor Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Employment contracts, termination, wages, work injuries, and labor compensation.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=400&q=80"
+                                alt="Criminal Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Criminal Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Criminal, financial, and cyber-related defense across all court levels.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=400&q=80"
+                                alt="Administrative Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Administrative Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Appeals, government decisions, grievances, and employee disputes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1548366086-7f1b76106622?w=400&q=80"
+                                alt="Maritime & Aviation Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Maritime & Aviation Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Shipping, marine insurance, collisions, air transport, and arbitration.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80"
+                                alt="Insurance Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Insurance Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Disputes in marine, land, medical, and life insurance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1620325867502-221cfb5faa5f?w=400&q=80"
+                                alt="Intellectual Property Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Intellectual Property Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Trademarks, patents, copyrights, innovation & brand protection.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scroll-button next" aria-label="Scroll right">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Commercial & Investment Laws Section -->
+        <section id="commercial-investment" class="horizontal-scroll-section">
+            <div class="section-header">
+                <h3 class="section-title">COMMERCIAL & INVESTMENT LAWS</h3>
+            </div>
+
+            <div class="scroll-container">
+                <button class="scroll-button prev" aria-label="Scroll left">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="cards-wrapper" id="commercial-investment-cards">
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&q=80"
+                                alt="Corporate Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Corporate Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Company formation, partnerships, mergers, acquisitions, and restructuring.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=400&q=80"
+                                alt="Foreign Investment Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Foreign Investment Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Licensing, joint ventures, and foreign capital regulation.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80"
+                                alt="Banking & Finance Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Banking & Finance Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Murabaha, letters of credit, bank loans, and client protection.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80"
+                                alt="Real Estate & Construction Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Real Estate & Construction Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Sales, leases, guarantees, and project delivery.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&q=80"
+                                alt="Arbitration Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Arbitration Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Domestic, international, maritime, and online arbitration.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80"
+                                alt="Tax Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Tax Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    VAT, corporate tax, and appeals before tax authorities.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scroll-button next" aria-label="Scroll right">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Digital & Modern Laws Section -->
+        <section id="digital-modern" class="horizontal-scroll-section">
+            <div class="section-header">
+                <h3 class="section-title">DIGITAL & MODERN LAWS</h3>
+            </div>
+
+            <div class="scroll-container">
+                <button class="scroll-button prev" aria-label="Scroll left">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="cards-wrapper" id="digital-modern-cards">
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=400&q=80"
+                                alt="Cybercrime Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Cybercrime Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Online fraud, extortion, hacking, and digital offenses.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80"
+                                alt="Artificial Intelligence Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Artificial Intelligence Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Regulation of AI systems and legal accountability of intelligent technologies.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=400&q=80"
+                                alt="Data Protection & Privacy Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Data Protection & Privacy Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Data storage, privacy compliance under PDPL & GDPR.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=400&q=80"
+                                alt="FinTech Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">FinTech Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Cryptocurrencies, e-wallets, digital trading, and crowdfunding platforms.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&q=80"
+                                alt="Blockchain Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Blockchain Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Smart contracts, virtual assets, and blockchain-based transactions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&q=80"
+                                alt="Digital & E-Commerce Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Digital & E-Commerce Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    E-contracts, digital signatures, and electronic evidence.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=80"
+                                alt="Cybersecurity Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Cybersecurity Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Protection against cyberattacks and digital breaches.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&q=80"
+                                alt="Digital Media Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Digital Media Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Online publishing, defamation, and digital copyright.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=400&q=80"
+                                alt="Emerging Technologies Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Emerging Technologies Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Robotics, drones, AI, and 3D printing.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80"
+                                alt="Digital IP Law" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">Digital IP Law</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    Protection of software, applications, and digital content.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scroll-button next" aria-label="Scroll right">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Top Banner -->
+    <div class="law-footer-banner">
+        <span class="law-footer-banner-text">If you have any problem in your life ... We are available</span>
+        <a href="#appointment" class="law-footer-consultation-btn">GET FREE CONSULTATION</a>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="law-footer-main">
+        <div class="law-footer-container">
+            <!-- About Company -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">About Us</h3>
+                <p class="law-footer-description">
+                    Salketbi is a trusted provider of high-quality water tank solutions, delivering durable,
+                    efficient, and customized products for residential, commercial, and industrial applications.
+                    With a commitment to innovation and reliability, we ensure every project meets the highest
+                    standards of performance.
+                </p>
+                <p class="law-footer-description">
+                    Our team focuses on advanced manufacturing practices, premium materials, and exceptional
+                    customer support—making Salketbi a preferred choice for clients across the region.
+                </p>
+
+                <div class="law-footer-social-icons">
+                    <a href="#" class="law-footer-social-link">f</a>
+                    <a href="#" class="law-footer-social-link">t</a>
+                    <a href="#" class="law-footer-social-link">g+</a>
+                    <a href="#" class="law-footer-social-link">in</a>
+                </div>
+            </div>
+
+            <!-- Keep In Touch -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">Keep In Touch</h3>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-regular fa-clock"></i></span>
+                    <span class="law-footer-contact-text">Sat - Mon</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <span class="law-footer-contact-text">Pyramid Centre- OFFICE No 314 - 65 Umm Hureir Road - Oud Metha
+                        - Dubai</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 4548 4741</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <span class="law-footer-contact-text">info@salketbi.com</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 50898 1112</span>
+                </div>
+            </div>
+
+            <!-- Explore Our Work -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">Explore Our Work</h3>
+                <ul class="law-footer-work-list">
+                    <li class="law-footer-work-item">Family Law</li>
+                    <li class="law-footer-work-item">Crime Law</li>
+                    <li class="law-footer-work-item">Business Law</li>
+                    <li class="law-footer-work-item">Industrial Law</li>
+                </ul>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">Working Hours</h3>
+                <div class="law-footer-hours-table">
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Monday</span>
+                        <span class="law-footer-time">9AM - 8PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Tuesday</span>
+                        <span class="law-footer-time">9AM - 7PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Wednesday</span>
+                        <span class="law-footer-time">Closed</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Thursday</span>
+                        <span class="law-footer-time">9AM - 1PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Friday</span>
+                        <span class="law-footer-time">9AM - 9PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Saturday</span>
+                        <span class="law-footer-time">8AM - 10PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Sunday</span>
+                        <span class="law-footer-time">Closed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Copyright -->
+    <div class="law-footer-bottom">
+        © Copyright SALKETBI.COM 2025. Designed and Developed by <a href="https://www.volgatigris.com/"
+            class="law-footer-copyright-link">Volga Tigris</a>
+    </div>
+</body>
+
+</html>

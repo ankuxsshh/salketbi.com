@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Team | SALKETBI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <script src="js/scrolltotop.js" defer></script>
+    <script src="js/toggle.js"></script>
+    <style>
+        /* Fixed Contact Icons */
+        .fixed-contact-icons {
+            position: fixed !important;
+            right: 0px !important;
+            bottom: 0% !important;
+            transform: translateY(-50%) !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 10px !important;
+            z-index: 9999 !important;
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 0%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .whatsapp-icon {
+            background: #25D366;
+        }
+
+        .whatsapp-icon:hover {
+            background: #1da851;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .call-icon {
+            background: #ffffff;
+        }
+
+        .call-icon:hover {
+            background: #333333;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-icon i {
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Contact Icons -->
+    <div class="fixed-contact-icons">
+        <a href="https://wa.me/971508981112" class="contact-icon whatsapp-icon" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+971508981112" class="contact-icon call-icon" aria-label="Call Us">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span onclick="window.location.href='tel:+971508981112'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 50898 1112
+                </span>
+                <span onclick="window.location.href='tel:+97145484741'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 4548 4741
+                </span>
+                <span onclick="window.location.href='mailto:info@salketbi.com'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                    info@salketbi.com
+                </span>
+            </div>
+
+            <div onclick="window.open('https://www.google.com/maps/place/Lawyer+SALMA+ALKETBI+Advocates+%26+Legal+Consultants+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%A9+%D8%B3%D9%84%D9%85%D9%89+%D8%A7%D9%84%D9%83%D8%AA%D8%A8%D9%8A+%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9+%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%E2%80%AD/@25.240876,55.3063311,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f43003fe089d7:0x209d084fcf34f6c!8m2!3d25.2408711!4d55.308906!16s%2Fg%2F11vrry8fxd?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D', '_blank');"
+                style="cursor: pointer;" class="location">
+                <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                Pyramid Centre- OFFICE No 314 - 65 Umm Hureir Road - Oud Metha - Dubai
+            </div>
+
+            <!-- Language Switcher Button -->
+            <div class="language-switcher">
+                <button class="lang-btn" id="langSwitch">
+                    <span class="lang-text">العربية</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="../images/logo.png" alt="SALKETBI Law Firm Logo">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav-wrapper">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="legalservices.html">Legal Services</a></li>
+                    <li class="active"><a href="legalteam.html">Legal Team</a></li>
+                    <li><a href="contactus.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Us Content -->
+    <div class="about-page-container">
+        <div class="about-page-wrapper">
+            <!-- Hero Header -->
+            <header class="about-hero-banner">
+                <h1 class="about-hero-heading">Legal Team</h1>
+                <p class="about-hero-breadcrumbs">
+                    <a href="/" class="about-breadcrumb-item">Home</a>
+                    <span>» Legal Team</span>
+                </p>
+            </header>
+
+            <section class="attorney-team-wrapper">
+                <div class="attorney-main-container">
+                    <!-- Header Section -->
+                    <div class="attorney-header-block">
+                        <h2 class="attorney-main-title">OUR ATTORNEY</h2>
+                        <p class="attorney-intro-text">
+                            Meet our experienced legal professionals dedicated to providing exceptional legal services.
+                            Our team brings diverse expertise and unwavering commitment to every case.
+                        </p>
+                    </div>
+
+                    <!-- Attorney Cards Grid -->
+                    <div class="attorney-cards-grid">
+                        <!-- Attorney Card 1 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Salma AlKetbi" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Salma AlKetbi</h3>
+                                <p class="attorney-job-title">Founder & Managing Lawyer</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Emirati licensed lawyer with Bachelor's in Law from Dubai Police Academy
+                                        </li>
+                                        <li>Expert in civil, commercial, labor, criminal, and family law cases</li>
+                                        <li>Specialized in maritime law, cybercrime, IP, and international arbitration
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 2 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Al Yazia Al Saboosi" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Al Yazia Al Saboosi</h3>
+                                <p class="attorney-job-title">Emirati Lawyer</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>UAE federal and local law expertise</li>
+                                        <li>Family law and personal status matters</li>
+                                        <li>Cultural sensitivity in legal practice</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 3 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Mustafa Ahmed" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Mustafa Ahmed</h3>
+                                <p class="attorney-job-title">15 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Commercial litigation and arbitration</li>
+                                        <li>Contract drafting and negotiation</li>
+                                        <li>International business transactions</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 4 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Nayle Mohammed" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Nayle Mohammed</h3>
+                                <p class="attorney-job-title">10 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Real estate and property law</li>
+                                        <li>Banking and finance regulations</li>
+                                        <li>Investment and asset protection</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 5 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Ammar AlZain" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Ammar AlZain</h3>
+                                <p class="attorney-job-title">8 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Employment and labor law</li>
+                                        <li>Immigration and visa services</li>
+                                        <li>Workplace compliance and HR advisory</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 6 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Hanan Khalid" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Hanan Khalid</h3>
+                                <p class="attorney-job-title">8 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Intellectual property rights</li>
+                                        <li>Trademark and patent registration</li>
+                                        <li>Technology and digital law</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Row -->
+                    <div class="attorney-cards-grid">
+                        <!-- Attorney Card 7 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Ahmed AlTahir" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Ahmed AlTahir</h3>
+                                <p class="attorney-job-title">8 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Criminal defense and prosecution</li>
+                                        <li>Civil rights and liberties</li>
+                                        <li>Court representation and appeals</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 8 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Kareem AlBediwi" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Kareem AlBediwi</h3>
+                                <p class="attorney-job-title">5 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Corporate governance and compliance</li>
+                                        <li>Mergers and acquisitions advisory</li>
+                                        <li>Regulatory affairs and licensing</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 9 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Medhat Ramadan" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Medhat Ramadan</h3>
+                                <p class="attorney-job-title">Accountant (7 Years)</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Financial auditing and reporting</li>
+                                        <li>Tax planning and compliance</li>
+                                        <li>Forensic accounting services</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 10 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Ayman Salah" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Ayman Salah</h3>
+                                <p class="attorney-job-title">8 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Insurance and claims management</li>
+                                        <li>Risk assessment and mitigation</li>
+                                        <li>Personal injury litigation</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 11 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="Sayed Mohamed" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">Sayed Mohamed</h3>
+                                <p class="attorney-job-title">8 Years of Experience</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>Maritime and shipping law</li>
+                                        <li>International trade regulations</li>
+                                        <li>Customs and logistics advisory</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Top Banner -->
+    <div class="law-footer-banner">
+        <span class="law-footer-banner-text">If you have any problem in your life ... We are available</span>
+        <a href="#appointment" class="law-footer-consultation-btn">GET FREE CONSULTATION</a>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="law-footer-main">
+        <div class="law-footer-container">
+            <!-- About Company -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">About Us</h3>
+                <p class="law-footer-description">
+                    Salketbi is a trusted provider of high-quality water tank solutions, delivering durable,
+                    efficient, and customized products for residential, commercial, and industrial applications.
+                    With a commitment to innovation and reliability, we ensure every project meets the highest
+                    standards of performance.
+                </p>
+                <p class="law-footer-description">
+                    Our team focuses on advanced manufacturing practices, premium materials, and exceptional
+                    customer support—making Salketbi a preferred choice for clients across the region.
+                </p>
+
+                <div class="law-footer-social-icons">
+                    <a href="#" class="law-footer-social-link">f</a>
+                    <a href="#" class="law-footer-social-link">t</a>
+                    <a href="#" class="law-footer-social-link">g+</a>
+                    <a href="#" class="law-footer-social-link">in</a>
+                </div>
+            </div>
+
+            <!-- Keep In Touch -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">Keep In Touch</h3>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-regular fa-clock"></i></span>
+                    <span class="law-footer-contact-text">Sat - Mon</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <span class="law-footer-contact-text">Pyramid Centre- OFFICE No 314 - 65 Umm Hureir Road - Oud Metha
+                        - Dubai</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 4548 4741</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <span class="law-footer-contact-text">info@salketbi.com</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 50898 1112</span>
+                </div>
+            </div>
+
+            <!-- Explore Our Work -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">Explore Our Work</h3>
+                <ul class="law-footer-work-list">
+                    <li class="law-footer-work-item">Family Law</li>
+                    <li class="law-footer-work-item">Crime Law</li>
+                    <li class="law-footer-work-item">Business Law</li>
+                    <li class="law-footer-work-item">Industrial Law</li>
+                </ul>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">Working Hours</h3>
+                <div class="law-footer-hours-table">
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Monday</span>
+                        <span class="law-footer-time">9AM - 8PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Tuesday</span>
+                        <span class="law-footer-time">9AM - 7PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Wednesday</span>
+                        <span class="law-footer-time">Closed</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Thursday</span>
+                        <span class="law-footer-time">9AM - 1PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Friday</span>
+                        <span class="law-footer-time">9AM - 9PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Saturday</span>
+                        <span class="law-footer-time">8AM - 10PM</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">Sunday</span>
+                        <span class="law-footer-time">Closed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Copyright -->
+    <div class="law-footer-bottom">
+        © Copyright SALKETBI.COM 2025. Designed and Developed by <a href="https://www.volgatigris.com/"
+            class="law-footer-copyright-link">Volga Tigris</a>
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات القانونية | سلكتبي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <script src="js/scrolltotop.js" defer></script>
+    <script src="js/services.js" defer></script>
+    <script src="js/toggle.js" defer></script>
+    <script src="js/button.js" defer></script>
+    <style>
+        /* Fixed Contact Icons */
+        .fixed-contact-icons {
+            position: fixed !important;
+            left: 0px !important;
+            right: auto !important;
+            bottom: 0% !important;
+            transform: translateY(-50%) !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 10px !important;
+            z-index: 9999 !important;
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 0%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .whatsapp-icon {
+            background: #25D366;
+        }
+
+        .whatsapp-icon:hover {
+            background: #1da851;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .call-icon {
+            background: #ffffff;
+        }
+
+        .call-icon:hover {
+            background: #333333;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-icon i {
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        /* RTL specific styles */
+        body {
+            text-align: right;
+            direction: rtl;
+        }
+
+        .top-bar-content,
+        .header-content,
+        .nav-menu {
+            direction: rtl;
+        }
+
+        .contact-info span,
+        .location {
+            margin-left: 20px;
+            margin-right: 0;
+        }
+
+        .icon {
+            margin-left: 5px;
+            margin-right: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Contact Icons -->
+    <div class="fixed-contact-icons">
+        <a href="https://wa.me/971508981112" class="contact-icon whatsapp-icon" target="_blank" aria-label="واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+971508981112" class="contact-icon call-icon" aria-label="اتصل بنا">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span onclick="window.location.href='tel:+971508981112'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 50898 1112
+                </span>
+                <span onclick="window.location.href='tel:+97145484741'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 4548 4741
+                </span>
+                <span onclick="window.location.href='mailto:info@salketbi.com'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                    info@salketbi.com
+                </span>
+            </div>
+
+            <div onclick="window.open('https://www.google.com/maps/place/Lawyer+SALMA+ALKETBI+Advocates+%26+Legal+Consultants+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%A9+%D8%B3%D9%84%D9%85%D9%89+%D8%A7%D9%84%D9%83%D8%AA%D8%A8%D9%8A+%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9+%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%E2%80%AD/@25.240876,55.3063311,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f43003fe089d7:0x209d084fcf34f6c!8m2!3d25.2408711!4d55.308906!16s%2Fg%2F11vrry8fxd?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D', '_blank');"
+                style="cursor: pointer;" class="location">
+                <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                مركز بيراميد - مكتب 314 - 65 طريق أم هرير - أم هرير - دبي
+            </div>
+
+            <!-- Language Switcher Button -->
+            <div class="language-switcher">
+                <button class="lang-btn" id="langSwitch">
+                    <span class="lang-text">English</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="../images/logo.png" alt="شعار مكتب سلكتبي للمحاماة">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" aria-label="تبديل القائمة">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav-wrapper">
+                <ul class="nav-menu">
+                    <li><a href="/">الرئيسية</a></li>
+                    <li><a href="aboutus.html">من نحن</a></li>
+                    <li class="active"><a href="legalservices.html">الخدمات القانونية</a></li>
+                    <li><a href="legalteam.html">فريقنا القانوني</a></li>
+                    <li><a href="contactus.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Us Content -->
+    <div class="about-page-container">
+        <div class="about-page-wrapper">
+            <!-- Hero Header -->
+            <header class="about-hero-banner">
+                <h1 class="about-hero-heading">الخدمات القانونية</h1>
+                <p class="about-hero-breadcrumbs">
+                    <a href="/" class="about-breadcrumb-item">الرئيسية</a>
+                    <span>» الخدمات القانونية</span>
+                </p>
+            </header>
+        </div>
+    </div>
+
+    <!-- Legal Services Section -->
+    <section class="legal-services-section">
+        <div class="legal-section-header">
+            <h2 class="legal-section-title">خدماتنا القانونية</h2>
+            <p class="legal-section-description">
+                في مكتب سلمى الكتبي للمحاماة والاستشارات القانونية، نقدم مجموعة كاملة من الخدمات القانونية التي تغطي
+                جميع فروع القانون في الإمارات، يقودها فريق من المحامين والمستشارين ذوي الخبرة العميقة في النظم القانونية
+                المحلية والدولية. نحن ملتزمون بتقديم حلول قانونية مهنية وعملية وموجهة نحو النتائج.
+            </p>
+        </div>
+
+        <div class="legal-cards-grid">
+            <!-- Card 1: General & Traditional Laws -->
+            <div class="legal-service-card">
+                <div class="legal-card-image-container">
+                    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80"
+                        alt="القوانين العامة والتقليدية" class="legal-card-image">
+                    <div class="legal-card-heading">
+                        <h3 class="legal-card-title">القوانين العامة والتقليدية</h3>
+                        <div class="legal-title-underline"></div>
+                    </div>
+                    <div class="legal-card-overlay">
+                        <p class="legal-card-description">
+                            خدمات قانونية شاملة تشمل القانون المدني، التجاري، الأسرة، العمل، الجنائي، الإداري، البحري
+                            والجوي، التأمين، وقانون الملكية الفكرية في جميع محاكم الإمارات.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Commercial & Investment Laws -->
+            <div class="legal-service-card">
+                <div class="legal-card-image-container">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
+                        alt="القوانين التجارية والاستثمارية" class="legal-card-image">
+                    <div class="legal-card-heading">
+                        <h3 class="legal-card-title">القوانين التجارية والاستثمارية</h3>
+                        <div class="legal-title-underline"></div>
+                    </div>
+                    <div class="legal-card-overlay">
+                        <p class="legal-card-description">
+                            توجيه خبير في قانون الشركات، الاستثمار الأجنبي، البنوك والتمويل، العقارات والبناء، التحكيم،
+                            وقانون الضرائب للشركات والمستثمرين في سوق الإمارات.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Digital & Modern Laws -->
+            <div class="legal-service-card">
+                <div class="legal-card-image-container">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+                        alt="القوانين الرقمية والحديثة" class="legal-card-image">
+                    <div class="legal-card-heading">
+                        <h3 class="legal-card-title">القوانين الرقمية والحديثة</h3>
+                        <div class="legal-title-underline"></div>
+                    </div>
+                    <div class="legal-card-overlay">
+                        <p class="legal-card-description">
+                            خدمات قانونية متطورة في الجرائم الإلكترونية، الذكاء الاصطناعي، حماية البيانات، التكنولوجيا
+                            المالية، البلوك تشين، التجارة الإلكترونية، الأمن السيبراني، وقانون الإعلام الرقمي - نحمي
+                            مستقبلك الرقمي بخبرة حديثة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail Wrapper -->
+    <div class="services-detail-wrapper">
+        <!-- General & Traditional Laws Section -->
+        <section id="general-traditional" class="horizontal-scroll-section">
+            <div class="section-header">
+                <h3 class="section-title">القوانين العامة والتقليدية</h3>
+            </div>
+
+            <div class="scroll-container">
+                <button class="scroll-button prev" aria-label="التمرير لليسار">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="cards-wrapper" id="general-traditional-cards">
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=400&q=80"
+                                alt="القانون المدني" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">القانون المدني</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    العقود، التعويضات، المسؤولية، الديون، المنازعات العقارية، التنفيذ، وحماية الحقوق.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&q=80"
+                                alt="القانون التجاري" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">القانون التجاري</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الشركات، الوكالات، الإفلاس، الشركات، التحكيم التجاري، والمنازعات التجارية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400&q=80"
+                                alt="قانون الأسرة والأحوال الشخصية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الأسرة والأحوال الشخصية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الزواج، الطلاق، الحضانة، النفقة، الميراث، والوصايا.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=80"
+                                alt="قانون العمل" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون العمل</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    عقود العمل، إنهاء الخدمة، الأجور، إصابات العمل، والتعويضات العمالية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=400&q=80"
+                                alt="القانون الجنائي" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">القانون الجنائي</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الدفاع في القضايا الجنائية، المالية، والمتعلقة بالجرائم الإلكترونية في جميع درجات
+                                    المحاكم.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=400&q=80"
+                                alt="القانون الإداري" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">القانون الإداري</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الطعون، القرارات الحكومية، التظلمات، ومنازعات الموظفين.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1548366086-7f1b76106622?w=400&q=80"
+                                alt="القانون البحري والجوي" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">القانون البحري والجوي</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الشحن، التأمين البحري، التصادمات، النقل الجوي، والتحكيم.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80"
+                                alt="قانون التأمين" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون التأمين</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    المنازعات في التأمين البحري، البري، الطبي، والتأمين على الحياة.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1620325867502-221cfb5faa5f?w=400&q=80"
+                                alt="قانون الملكية الفكرية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الملكية الفكرية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    العلامات التجارية، البراءات، حقوق النشر، الابتكار، وحماية العلامات التجارية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scroll-button next" aria-label="التمرير لليمين">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Commercial & Investment Laws Section -->
+        <section id="commercial-investment" class="horizontal-scroll-section">
+            <div class="section-header">
+                <h3 class="section-title">القوانين التجارية والاستثمارية</h3>
+            </div>
+
+            <div class="scroll-container">
+                <button class="scroll-button prev" aria-label="التمرير لليسار">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="cards-wrapper" id="commercial-investment-cards">
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&q=80"
+                                alt="قانون الشركات" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الشركات</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    تأسيس الشركات، الشراكات، الاندماج، الاستحواذ، وإعادة الهيكلة.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=400&q=80"
+                                alt="قانون الاستثمار الأجنبي" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الاستثمار الأجنبي</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    التراخيص، المشاريع المشتركة، وتنظيم رأس المال الأجنبي.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80"
+                                alt="قانون البنوك والتمويل" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون البنوك والتمويل</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    المرابحة، اعتمادات المستندية، القروض البنكية، وحماية العملاء.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80"
+                                alt="قانون العقارات والبناء" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون العقارات والبناء</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    المبيعات، الإيجارات، الضمانات، وتسليم المشاريع.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&q=80"
+                                alt="قانون التحكيم" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون التحكيم</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    التحكيم المحلي، الدولي، البحري، والتحكيم الإلكتروني.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80"
+                                alt="قانون الضرائب" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الضرائب</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    ضريبة القيمة المضافة، ضريبة الشركات، والطعون أمام السلطات الضريبية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scroll-button next" aria-label="التمرير لليمين">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Digital & Modern Laws Section -->
+        <section id="digital-modern" class="horizontal-scroll-section">
+            <div class="section-header">
+                <h3 class="section-title">القوانين الرقمية والحديثة</h3>
+            </div>
+
+            <div class="scroll-container">
+                <button class="scroll-button prev" aria-label="التمرير لليسار">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="cards-wrapper" id="digital-modern-cards">
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=400&q=80"
+                                alt="قانون الجرائم الإلكترونية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الجرائم الإلكترونية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الاحتيال الإلكتروني، الابتزاز، الاختراق، والجرائم الرقمية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80"
+                                alt="قانون الذكاء الاصطناعي" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الذكاء الاصطناعي</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    تنظيم أنظمة الذكاء الاصطناعي والمساءلة القانونية للتقنيات الذكية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=400&q=80"
+                                alt="قانون حماية البيانات والخصوصية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون حماية البيانات والخصوصية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    تخزين البيانات، الامتثال للخصوصية بموجب قانون حماية البيانات الشخصية واللائحة العامة
+                                    لحماية البيانات.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=400&q=80"
+                                alt="قانون التكنولوجيا المالية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون التكنولوجيا المالية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    العملات المشفرة، المحافظ الإلكترونية، التداول الرقمي، ومنصات التمويل الجماعي.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&q=80"
+                                alt="قانون البلوك تشين" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون البلوك تشين</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    العقود الذكية، الأصول الافتراضية، والمعاملات القائمة على البلوك تشين.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&q=80"
+                                alt="قانون التجارة الإلكترونية والرقمية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون التجارة الإلكترونية والرقمية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    العقود الإلكترونية، التوقيعات الرقمية، والأدلة الإلكترونية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=80"
+                                alt="قانون الأمن السيبراني" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الأمن السيبراني</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الحماية من الهجمات الإلكترونية والاختراقات الرقمية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&q=80"
+                                alt="قانون الإعلام الرقمي" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الإعلام الرقمي</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    النشر الإلكتروني، القذف، وحقوق النشر الرقمية.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=400&q=80"
+                                alt="قانون التقنيات الناشئة" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون التقنيات الناشئة</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    الروبوتات، الطائرات بدون طيار، الذكاء الاصطناعي، والطباعة ثلاثية الأبعاد.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card-image-container">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80"
+                                alt="قانون الملكية الفكرية الرقمية" class="service-card-image">
+                            <div class="service-card-heading">
+                                <h4 class="service-card-title">قانون الملكية الفكرية الرقمية</h4>
+                                <div class="service-title-underline"></div>
+                            </div>
+                            <div class="service-card-overlay">
+                                <p class="service-card-description">
+                                    حماية البرامج، التطبيقات، والمحتوى الرقمي.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scroll-button next" aria-label="التمرير لليمين">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Top Banner -->
+    <div class="law-footer-banner">
+        <span class="law-footer-banner-text">إذا كانت لديك أي مشكلة في حياتك ... نحن متاحون</span>
+        <a href="#appointment" class="law-footer-consultation-btn">احصل على استشارة مجانية</a>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="law-footer-main">
+        <div class="law-footer-container">
+            <!-- About Company -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">من نحن</h3>
+                <p class="law-footer-description">
+                    سلكتبي هي مزود موثوق لحلول خزانات المياه عالية الجودة، حيث نقدم منتجات متينة وفعالة ومخصصة للتطبيقات
+                    السكنية والتجارية والصناعية. مع الالتزام بالابتكار والموثوقية، نضمن أن كل مشروع يلبي أعلى معايير
+                    الأداء.
+                </p>
+                <p class="law-footer-description">
+                    يركز فريقنا على ممارسات التصنيع المتقدمة والمواد الممتازة والدعم الاستثنائي للعملاء - مما يجعل
+                    سلكتبي الخيار المفضل للعملاء في جميع أنحاء المنطقة.
+                </p>
+
+                <div class="law-footer-social-icons">
+                    <a href="#" class="law-footer-social-link">ف</a>
+                    <a href="#" class="law-footer-social-link">ت</a>
+                    <a href="#" class="law-footer-social-link">ج+</a>
+                    <a href="#" class="law-footer-social-link">ل</a>
+                </div>
+            </div>
+
+            <!-- Keep In Touch -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">ابق على تواصل</h3>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-regular fa-clock"></i></span>
+                    <span class="law-footer-contact-text">السبت - الاثنين</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <span class="law-footer-contact-text">مركز بيراميد - مكتب 314 - 65 طريق أم هرير - أم هرير -
+                        دبي</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 4548 4741</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <span class="law-footer-contact-text">info@salketbi.com</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 50898 1112</span>
+                </div>
+            </div>
+
+            <!-- Explore Our Work -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">اكتشف أعمالنا</h3>
+                <ul class="law-footer-work-list">
+                    <li class="law-footer-work-item">قانون الأسرة</li>
+                    <li class="law-footer-work-item">القانون الجنائي</li>
+                    <li class="law-footer-work-item">قانون الأعمال</li>
+                    <li class="law-footer-work-item">القانون الصناعي</li>
+                </ul>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">ساعات العمل</h3>
+                <div class="law-footer-hours-table">
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الإثنين</span>
+                        <span class="law-footer-time">9 صباحاً - 8 مساءً</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الثلاثاء</span>
+                        <span class="law-footer-time">9 صباحاً - 7 مساءً</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الأربعاء</span>
+                        <span class="law-footer-time">مغلق</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الخميس</span>
+                        <span class="law-footer-time">9 صباحاً - 1 ظهراً</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الجمعة</span>
+                        <span class="law-footer-time">9 صباحاً - 9 مساءً</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">السبت</span>
+                        <span class="law-footer-time">8 صباحاً - 10 مساءً</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الأحد</span>
+                        <span class="law-footer-time">مغلق</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Copyright -->
+    <div class="law-footer-bottom">
+        © حقوق النشر SALKETBI.COM 2025. صمم وطور بواسطة <a href="https://www.volgatigris.com/"
+            class="law-footer-copyright-link">فولجا تايغرis</a>
+    </div>
+
+</body>
+
+</html>

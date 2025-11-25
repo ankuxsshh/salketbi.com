@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن | سلكتبي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <script src="js/scrolltotop.js" defer></script>
+    <script src="js/toggle.js"></script>
+    <style>
+        /* Fixed Contact Icons */
+        .fixed-contact-icons {
+            position: fixed !important;
+            left: 0px !important;
+            bottom: 0% !important;
+            transform: translateY(-50%) !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 10px !important;
+            z-index: 9999 !important;
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 0%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .whatsapp-icon {
+            background: #25D366;
+        }
+
+        .whatsapp-icon:hover {
+            background: #1da851;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .call-icon {
+            background: #ffffff;
+        }
+
+        .call-icon:hover {
+            background: #333333;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-icon i {
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Contact Icons -->
+    <div class="fixed-contact-icons">
+        <a href="https://wa.me/971508981112" class="contact-icon whatsapp-icon" target="_blank" aria-label="الواتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+971508981112" class="contact-icon call-icon" aria-label="اتصل بنا">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span onclick="window.location.href='tel:+971508981112'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 50898 1112
+                </span>
+                <span onclick="window.location.href='tel:+97145484741'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 4548 4741
+                </span>
+                <span onclick="window.location.href='mailto:info@salketbi.com'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                    info@salketbi.com
+                </span>
+            </div>
+
+            <div onclick="window.open('https://www.google.com/maps/place/Lawyer+SALMA+ALKETBI+Advocates+%26+Legal+Consultants+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%A9+%D8%B3%D9%84%D9%85%D9%89+%D8%A7%D9%84%D9%83%D8%AA%D8%A8%D9%8A+%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9+%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%E2%80%AD/@25.240876,55.3063311,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f43003fe089d7:0x209d084fcf34f6c!8m2!3d25.2408711!4d55.308906!16s%2Fg%2F11vrry8fxd?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D', '_blank');"
+                style="cursor: pointer;" class="location">
+                <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                Pyramid Centre- OFFICE No 314 - 65 Umm Hureir Road - Oud Metha - Dubai
+            </div>
+
+            <!-- Language Switcher Button -->
+            <div class="language-switcher">
+                <button class="lang-btn" id="langSwitch">
+                    <span class="lang-text">العربية</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="../images/logo.png" alt="شعار مكتب سلمى الكتبي للمحاماة">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" aria-label="تبديل القائمة">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav-wrapper">
+                <ul class="nav-menu">
+                    <li><a href="index-ar.html">الرئيسية</a></li>
+                    <li class="active"><a href="aboutus-ar.html">من نحن</a></li>
+                    <li><a href="legalservices-ar.html">الخدمات القانونية</a></li>
+                    <li><a href="legalteam-ar.html">فريقنا القانوني</a></li>
+                    <li><a href="contactus-ar.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Us Content -->
+    <div class="about-page-container">
+        <div class="about-page-wrapper">
+
+            <!-- Hero Header -->
+            <header class="about-hero-banner">
+                <h1 class="about-hero-heading">من نحن</h1>
+                <p class="about-hero-breadcrumbs">
+                    <a href="/" class="about-breadcrumb-item">الرئيسية</a>
+                    <span>» من نحن</span>
+                </p>
+            </header>
+
+            <!-- Main Content -->
+            <section class="about-main-section">
+                <div class="about-content-layout">
+
+                    <!-- Image Section -->
+                    <div class="about-visual-wrapper">
+                        <div class="about-image">
+                            <img src="../images/aboutus.webp" alt="عن مكتب سلمى الكتبي للمحاماة">
+                        </div>
+                    </div>
+
+                    <!-- Text Content -->
+                    <div class="about-text-block">
+                        <h2 class="about-title">
+                            عن <span class="highlight">مكتب سلمى الكتبي للمحاماة والاستشارات القانونية</span>
+                        </h2>
+
+                        <p class="about-intro-paragraph">
+                            مكتب سلمى الكتبي للمحاماة والاستشارات القانونية هو مكتب قانوني إماراتي مرخص يقدم خدمات
+                            قانونية شاملة للأفراد والشركات محليًا ودوليًا. يتميز المكتب بفهمه العميق للقوانين المحلية
+                            والإقليمية والدولية، ممزجًا بين المبادئ القانونية التقليدية والرؤية الحديثة والممارسة
+                            المتقدمة. نحن ملتزمون بالاحترافية والدقة والشفافية، ونقدم حلولاً قانونية مبتكرة تتماشى مع
+                            التطور التشريعي والتكنولوجي في دولة الإمارات العربية المتحدة.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="about-appointment-banner">
+                <h2 class="about-appointment-title">هل تحتاج إلى موعد للمساعدة؟</h2>
+                <a href="contactus.html" class="about-appointment-btn">احجز موعدًا</a>
+            </section>
+        </div>
+    </div>
+
+    <!-- Our Clients Section -->
+    <section class="clients-section">
+        <h2>عملاؤنا</h2>
+
+        <div class="slider-container">
+            <div class="slider-track">
+
+                <div class="client-card"><img src="../images/17.png" alt="Client 3"></div>
+                <div class="client-card"><img src="../images/18.png" alt="Client 4"></div>
+                <div class="client-card"><img src="../images/19.png" alt="Client 5"></div>
+                <div class="client-card"><img src="../images/14.png" alt="Client 1"></div>
+                <div class="client-card"><img src="../images/15.png" alt="Client 2"></div>
+                <div class="client-card"><img src="../images/16.png" alt="Client 2"></div>
+                <div class="client-card"><img src="../images/20.png" alt="Client 6"></div>
+                <div class="client-card"><img src="../images/21.png" alt="Client 7"></div>
+                <div class="client-card"><img src="../images/22.png" alt="Client 8"></div>
+                <div class="client-card"><img src="../images/23.png" alt="Client 9"></div>
+                <div class="client-card"><img src="../images/24.png" alt="Client 10"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Sections -->
+    <div class="founder-content-wrapper">
+
+        <!-- Founder Section 1 -->
+        <div class="founder-section">
+            <div class="founder-content">
+                <div class="section-label">رسالة المؤسسة</div>
+                <h2>تعرف على <span>سلمى الكتبي</span></h2>
+
+                <p>
+                    منذ تأسيس <strong>مكتب سلمى الكتبي للمحاماة والاستشارات القانونية</strong>، كان هدفي دائمًا إنشاء
+                    أكثر من مجرد مكتب محاماة تقليدي — بل منصة قانونية حديثة تُمارس فيها العدالة بعقلية رقمية وقلب
+                    إنساني.
+                </p>
+                <p>
+                    علمتني تجربتي أن النجاح في القانون لا يتحقق فقط من خلال إتقان التشريعات، بل من خلال فهم الناس —
+                    قصصهم، تحدياتهم، ومشاعرهم.
+                </p>
+                <p>
+                    في مكتبنا، ندمج الفكر القانوني العميق، البصيرة العملية، والابتكار الذكي، مستفيدين من قوة التحول
+                    الرقمي لتقديم حلول قانونية مبتكرة بدقة واحترافية.
+                </p>
+                <p>
+                    هدفي أن يظل مكتبنا نموذجًا إماراتيًا رائدًا في المحاماة الحديثة، يجمع بين التراث القانوني، التقدم
+                    التكنولوجي، الابتكار الرقمي، والتعاطف الإنساني.
+                </p>
+
+                <p class="founder-signature">
+                    مع الحب والاحترام،<br>
+                    <strong>سلمى الكتبي</strong><br>
+                    المؤسسة والمحامية الإدارية
+                </p>
+            </div>
+
+            <div class="founder-image">
+                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                    alt="صورة المؤسسة">
+                <div class="experience-badge">
+                    <h3>المؤسسة</h3>
+                    <p>سلمى الكتبي</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Founder Section 2 -->
+        <div class="founder-section reverse">
+            <div class="founder-content">
+                <div class="section-label">رؤية المؤسسة</div>
+                <h2>رسالة من <span>سلمى الكتبي</span></h2>
+
+                <p>
+                    أسست <strong>مكتب سلمى الكتبي للمحاماة والاستشارات القانونية</strong> لإنشاء بيت للعدالة الحديثة،
+                    حيث يلتقي القانون بالتكنولوجيا، والمنطق بالقلب.
+                </p>
+                <p>
+                    في عصر التحول الرقمي هذا، تتطلب العدالة عقلًا قانونيًا متطورًا — عقلًا يتبنى الابتكار دون أن يفقد
+                    إنسانيته.
+                </p>
+                <p>
+                    نجمع بين الاحترافية، الدقة، والتكنولوجيا لتقديم حلول قانونية ذكية يوجهها المنطق والتعاطف معًا.
+                </p>
+                <p>
+                    هدفي أن يظل مكتبنا نموذجًا إماراتيًا رائدًا في المحاماة يجمع بين التراث والابتكار، العدالة والتعاطف.
+                </p>
+
+                <p class="founder-signature">
+                    مع الحب والاحترام،<br>
+                    <strong>سلمى الكتبي</strong><br>
+                    المؤسسة والمحامية الإدارية
+                </p>
+            </div>
+
+            <div class="founder-image">
+                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                    alt="صورة المؤسسة">
+                <div class="experience-badge">
+                    <h3>المؤسسة</h3>
+                    <p>المحامية الإدارية</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <!-- Mission Vision Values -->
+    <div class="mainContainer1">
+
+        <!-- Section 1 -->
+        <div class="sectionCard1">
+            <div class="contentArea1">
+                <div class="decorLine1"></div>
+                <h2 class="titleText1">مهمتنا</h2>
+                <p class="descriptionText1">
+                    مهمتنا هي جعل العدالة ممارسة حية — مبنية على الفهم العميق، الدقة القانونية، والتقنيات الحديثة التي
+                    تمكن من تقديم حلول عملية وفي الوقت المناسب لعملائنا.
+                </p>
+            </div>
+
+            <div class="visualArea1">
+                <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=1200&fit=crop"
+                    alt="ميزان العدالة" class="bgImage1">
+                <div class="overlayEffect1"></div>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="sectionCard2">
+            <div class="visualArea2">
+                <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1200&h=1200&fit=crop"
+                    alt="الوثائق القانونية" class="bgImage2">
+                <div class="overlayEffect2"></div>
+            </div>
+            <div class="contentArea2">
+                <div class="decorLine1"></div>
+                <h2 class="titleText2">رؤيتنا</h2>
+                <p class="descriptionText2">
+                    رؤيتنا هي أن نقف كرمز متميز للمحاماة الإماراتية، ورفع مستوى الخدمات القانونية إلى مستويات جديدة من
+                    الابتكار والاحترافية.
+                </p>
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="sectionCard3">
+            <div class="contentArea3">
+                <div class="decorLine1"></div>
+                <h2 class="titleText3">قيمنا</h2>
+                <p class="descriptionText3">
+                    نؤمن أن النجاح في المحاماة يُبنى على النزاهة، السرية، الدقة، والاحترافية — مع وضع العملاء في قلب كل
+                    ما نقوم به.
+                </p>
+            </div>
+            <div class="visualArea3">
+                <img src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=1200&h=1200&fit=crop"
+                    alt="استشارة قانونية" class="bgImage3">
+                <div class="overlayEffect3"></div>
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="sectionCard2">
+            <div class="visualArea2">
+                <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1200&h=1200&fit=crop"
+                    alt="الكتب القانونية" class="bgImage2">
+                <div class="overlayEffect2"></div>
+            </div>
+            <div class="contentArea2">
+                <div class="decorLine1"></div>
+                <h2 class="titleText2">أهدافنا</h2>
+                <p class="descriptionText2">
+                    هدفنا هو أن نصبح أحد الكيانات القانونية الرائدة في الإمارات من خلال تقديم خدمات قانونية شاملة مدفوعة
+                    بالخبرة والابتكار.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <!-- Footer Top Banner -->
+    <div class="law-footer-banner">
+        <span class="law-footer-banner-text">إذا كانت لديك أي مشكلة في حياتك ... نحن متاحون</span>
+        <a href="#appointment" class="law-footer-consultation-btn">احصل على استشارة مجانية</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="law-footer-main">
+        <div class="law-footer-container">
+
+            <!-- About Company -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">من نحن</h3>
+                <p class="law-footer-description">
+                    سلكتبي هو مزود موثوق لحلول خزانات المياه عالية الجودة، حيث نقدم منتجات متينة وفعالة ومخصصة للتطبيقات
+                    السكنية والتجارية والصناعية. مع الالتزام بالابتكار والموثوقية، نضمن أن كل مشروع يلبي أعلى معايير
+                    الأداء.
+                </p>
+                <p class="law-footer-description">
+                    يركز فريقنا على ممارسات التصنيع المتقدمة، المواد الممتازة، ودعم العملاء الاستثنائي — مما يجعل سلكتبي
+                    الخيار المفضل للعملاء في جميع أنحاء المنطقة.
+                </p>
+
+                <div class="law-footer-social-icons">
+                    <a href="#" class="law-footer-social-link">ف</a>
+                    <a href="#" class="law-footer-social-link">ت</a>
+                    <a href="#" class="law-footer-social-link">ج+</a>
+                    <a href="#" class="law-footer-social-link">ل</a>
+                </div>
+            </div>
+
+            <!-- Keep in Touch -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">ابق على اتصال</h3>
+
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-regular fa-clock"></i></span>
+                    <span class="law-footer-contact-text">السبت - الاثنين</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <span class="law-footer-contact-text">مركز هرم - مكتب 314 - عود ميثاء - دبي</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 4548 4741</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <span class="law-footer-contact-text">info@salketbi.com</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 50898 1112</span>
+                </div>
+            </div>
+
+            <!-- Explore our work -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">استكشف أعمالنا</h3>
+                <ul class="law-footer-work-list">
+                    <li class="law-footer-work-item">قانون الأسرة</li>
+                    <li class="law-footer-work-item">القانون الجنائي</li>
+                    <li class="law-footer-work-item">قانون الأعمال</li>
+                    <li class="law-footer-work-item">القانون الصناعي</li>
+                </ul>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">ساعات العمل</h3>
+                <div class="law-footer-hours-table">
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الإثنين</span>
+                        <span class="law-footer-time">9 ص - 8 م</span>
+                    </div>
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الثلاثاء</span>
+                        <span class="law-footer-time">9 ص - 7 م</span>
+                    </div>
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الأربعاء</span>
+                        <span class="law-footer-time">مغلق</span>
+                    </div>
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الخميس</span>
+                        <span class="law-footer-time">9 ص - 1 م</span>
+                    </div>
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الجمعة</span>
+                        <span class="law-footer-time">9 ص - 9 م</span>
+                    </div>
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">السبت</span>
+                        <span class="law-footer-time">8 ص - 10 م</span>
+                    </div>
+
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الأحد</span>
+                        <span class="law-footer-time">مغلق</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bottom -->
+    <div class="law-footer-bottom">
+        © حقوق الطبع والنشر SALKETBI.COM 2025. صمم وطور بواسطة
+        <a href="https://www.volgatigris.com/" class="law-footer-copyright-link">
+            فولجا تايجرس
+        </a>
+    </div>
+
+</body>
+
+</html>

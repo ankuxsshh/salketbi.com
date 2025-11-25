@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فريقنا القانوني | سلكتبي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <script src="js/scrolltotop.js" defer></script>
+    <script src="js/toggle.js"></script>
+    <style>
+        /* Fixed Contact Icons */
+        .fixed-contact-icons {
+            position: fixed !important;
+            left: 0px !important;
+            bottom: 0% !important;
+            transform: translateY(-50%) !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 10px !important;
+            z-index: 9999 !important;
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 0%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .whatsapp-icon {
+            background: #25D366;
+        }
+
+        .whatsapp-icon:hover {
+            background: #1da851;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .call-icon {
+            background: #ffffff;
+        }
+
+        .call-icon:hover {
+            background: #333333;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-icon i {
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Contact Icons -->
+    <div class="fixed-contact-icons">
+        <a href="https://wa.me/971508981112" class="contact-icon whatsapp-icon" target="_blank" aria-label="الواتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+971508981112" class="contact-icon call-icon" aria-label="اتصل بنا">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span onclick="window.location.href='tel:+971508981112'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 50898 1112
+                </span>
+                <span onclick="window.location.href='tel:+97145484741'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                    +971 4548 4741
+                </span>
+                <span onclick="window.location.href='mailto:info@salketbi.com'" style="cursor: pointer;">
+                    <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                    info@salketbi.com
+                </span>
+            </div>
+
+            <div onclick="window.open('https://www.google.com/maps/place/Lawyer+SALMA+ALKETBI+Advocates+%26+Legal+Consultants+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%A9+%D8%B3%D9%84%D9%85%D9%89+%D8%A7%D9%84%D9%83%D8%AA%D8%A8%D9%8A+%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9+%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%E2%80%AD/@25.240876,55.3063311,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f43003fe089d7:0x209d084fcf34f6c!8m2!3d25.2408711!4d55.308906!16s%2Fg%2F11vrry8fxd?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D', '_blank');"
+                style="cursor: pointer;" class="location">
+                <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                Pyramid Centre- OFFICE No 314 - 65 Umm Hureir Road - Oud Metha - Dubai
+            </div>
+
+            <!-- Language Switcher Button -->
+            <div class="language-switcher">
+                <button class="lang-btn" id="langSwitch">
+                    <span class="lang-text">العربية</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="/">
+                    <img src="../images/logo.png" alt="شعار مكتب سلمى الكتبي للمحاماة">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" aria-label="تبديل القائمة">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav-wrapper">
+                <ul class="nav-menu">
+                    <li><a href="index-ar.html">الرئيسية</a></li>
+                    <li><a href="aboutus-ar.html">من نحن</a></li>
+                    <li><a href="legalservices-ar.html">الخدمات القانونية</a></li>
+                    <li class="active"><a href="legalteam-ar.html">فريقنا القانوني</a></li>
+                    <li><a href="contactus-ar.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Us Content -->
+    <div class="about-page-container">
+        <div class="about-page-wrapper">
+            <!-- Hero Header -->
+            <header class="about-hero-banner">
+                <h1 class="about-hero-heading">فريقنا القانوني</h1>
+                <p class="about-hero-breadcrumbs">
+                    <a href="/" class="about-breadcrumb-item">الرئيسية</a>
+                    <span>» فريقنا القانوني</span>
+                </p>
+            </header>
+
+            <section class="attorney-team-wrapper">
+                <div class="attorney-main-container">
+                    <!-- Header Section -->
+                    <div class="attorney-header-block">
+                        <h2 class="attorney-main-title">محامونا</h2>
+                        <p class="attorney-intro-text">
+                            تعرف على محترفينا القانونيين ذوي الخبرة المكرسين لتقديم خدمات قانونية استثنائية. يجلب فريقنا
+                            خبرات متنوعة والتزامًا لا يتزعزع في كل قضية.
+                        </p>
+                    </div>
+
+                    <!-- Attorney Cards Grid -->
+                    <div class="attorney-cards-grid">
+                        <!-- Attorney Card 1 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="سلمى الكتبي" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">سلمى الكتبي</h3>
+                                <p class="attorney-job-title">المؤسسة والمحامية الإدارية</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>محامية إماراتية مرخصة حاصلة على بكالوريوس في القانون من أكاديمية شرطة دبي
+                                        </li>
+                                        <li>خبيرة في القضايا المدنية، التجارية، العمل، الجنائية، وقانون الأسرة</li>
+                                        <li>متخصصة في القانون البحري، الجرائم الإلكترونية، الملكية الفكرية، والتحكيم
+                                            الدولي</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 2 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="اليازية الصبوسي" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">اليازية الصبوسي</h3>
+                                <p class="attorney-job-title">محامية إماراتية</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>خبرة في القانون الاتحادي والمحلي في الإمارات</li>
+                                        <li>قانون الأسرة ومسائل الأحوال الشخصية</li>
+                                        <li>الحساسية الثقافية في الممارسة القانونية</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 3 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="مصطفى أحمد" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">مصطفى أحمد</h3>
+                                <p class="attorney-job-title">15 سنة خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>المنازعات التجارية والتحكيم</li>
+                                        <li>صياغة العقود والتفاوض</li>
+                                        <li>المعاملات التجارية الدولية</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 4 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="نايل محمد" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">نايل محمد</h3>
+                                <p class="attorney-job-title">10 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>قانون العقارات والممتلكات</li>
+                                        <li>اللوائح المصرفية والمالية</li>
+                                        <li>الاستثمار وحماية الأصول</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 5 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="عمر الزين" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">عمر الزين</h3>
+                                <p class="attorney-job-title">8 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>قانون العمل والتوظيف</li>
+                                        <li>خدمات الهجرة والتأشيرات</li>
+                                        <li>الامتثال في مكان العمل والاستشارات الموارد البشرية</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 6 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="حنان خالد" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">حنان خالد</h3>
+                                <p class="attorney-job-title">8 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>حقوق الملكية الفكرية</li>
+                                        <li>تسجيل العلامات التجارية والبراءات</li>
+                                        <li>قانون التكنولوجيا والرقمي</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Row -->
+                    <div class="attorney-cards-grid">
+                        <!-- Attorney Card 7 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="أحمد الطاهر" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">أحمد الطاهر</h3>
+                                <p class="attorney-job-title">8 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>الدفاع الجنائي والنيابة</li>
+                                        <li>الحقوق المدنية والحريات</li>
+                                        <li>التمثيل أمام المحاكم والاستئنافات</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 8 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="كريم البدوي" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">كريم البدوي</h3>
+                                <p class="attorney-job-title">5 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>حوكمة الشركات والامتثال</li>
+                                        <li>استشارات الاندماج والاستحواذ</li>
+                                        <li>الشؤون التنظيمية والتراخيص</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 9 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="مدحت رمضان" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">مدحت رمضان</h3>
+                                <p class="attorney-job-title">محاسب (7 سنوات)</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>المراجعة المالية وإعداد التقارير</li>
+                                        <li>التخطيط الضريبي والامتثال</li>
+                                        <li>خدمات المحاسبة الجنائية</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 10 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="أيمن صلاح" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">أيمن صلاح</h3>
+                                <p class="attorney-job-title">8 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>التأمين وإدارة المطالبات</li>
+                                        <li>تقييم المخاطر والتخفيف منها</li>
+                                        <li>دعاوى الإصابات الشخصية</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Attorney Card 11 -->
+                        <div class="attorney-profile-card">
+                            <div class="attorney-image-holder">
+                                <img src="https://img.freepik.com/premium-vector/vector-flat-illustration-avatar-user-profile-person-icon-profile-picture-suitable-social-media-profiles-icons-screensavers-as-template_719432-2506.jpg"
+                                    alt="سيد محمد" class="attorney-photo">
+                                <div class="attorney-overlay-layer"></div>
+                            </div>
+                            <div class="attorney-info-section">
+                                <h3 class="attorney-full-name">سيد محمد</h3>
+                                <p class="attorney-job-title">8 سنوات خبرة</p>
+                                <div class="attorney-description">
+                                    <ul>
+                                        <li>القانون البحري والشحن</li>
+                                        <li>لوائح التجارة الدولية</li>
+                                        <li>استشارات الجمارك واللوجستيات</li>
+                                    </ul>
+                                </div>
+                                <div class="attorney-social-links">
+                                    <a href="#" class="attorney-social-btn attorney-facebook-btn">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-twitter-btn">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-linkedin-btn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="attorney-social-btn attorney-google-btn">
+                                        <i class="fab fa-google-plus-g"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Top Banner -->
+    <div class="law-footer-banner">
+        <span class="law-footer-banner-text">إذا كانت لديك أي مشكلة في حياتك ... نحن متاحون</span>
+        <a href="#appointment" class="law-footer-consultation-btn">احصل على استشارة مجانية</a>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="law-footer-main">
+        <div class="law-footer-container">
+            <!-- About Company -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">من نحن</h3>
+                <p class="law-footer-description">
+                    سلكتبي هو مزود موثوق لحلول خزانات المياه عالية الجودة، حيث نقدم منتجات متينة وفعالة ومخصصة للتطبيقات
+                    السكنية والتجارية والصناعية. مع الالتزام بالابتكار والموثوقية، نضمن أن كل مشروع يلبي أعلى معايير
+                    الأداء.
+                </p>
+                <p class="law-footer-description">
+                    يركز فريقنا على ممارسات التصنيع المتقدمة، المواد الممتازة، ودعم العملاء الاستثنائي — مما يجعل سلكتبي
+                    الخيار المفضل للعملاء في جميع أنحاء المنطقة.
+                </p>
+
+                <div class="law-footer-social-icons">
+                    <a href="#" class="law-footer-social-link">ف</a>
+                    <a href="#" class="law-footer-social-link">ت</a>
+                    <a href="#" class="law-footer-social-link">ج+</a>
+                    <a href="#" class="law-footer-social-link">ل</a>
+                </div>
+            </div>
+
+            <!-- Keep In Touch -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">ابق على اتصال</h3>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-regular fa-clock"></i></span>
+                    <span class="law-footer-contact-text">السبت - الاثنين</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <span class="law-footer-contact-text">مركز هرم - مكتب 314 - 65 شارع أم هرير - عود ميثاء - دبي</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 4548 4741</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <span class="law-footer-contact-text">info@salketbi.com</span>
+                </div>
+                <div class="law-footer-contact-item">
+                    <span class="law-footer-contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <span class="law-footer-contact-text">+971 50898 1112</span>
+                </div>
+            </div>
+
+            <!-- Explore Our Work -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">استكشف أعمالنا</h3>
+                <ul class="law-footer-work-list">
+                    <li class="law-footer-work-item">قانون الأسرة</li>
+                    <li class="law-footer-work-item">القانون الجنائي</li>
+                    <li class="law-footer-work-item">قانون الأعمال</li>
+                    <li class="law-footer-work-item">القانون الصناعي</li>
+                </ul>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="law-footer-column">
+                <h3 class="law-footer-heading">ساعات العمل</h3>
+                <div class="law-footer-hours-table">
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الإثنين</span>
+                        <span class="law-footer-time">9 ص - 8 م</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الثلاثاء</span>
+                        <span class="law-footer-time">9 ص - 7 م</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الأربعاء</span>
+                        <span class="law-footer-time">مغلق</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الخميس</span>
+                        <span class="law-footer-time">9 ص - 1 م</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الجمعة</span>
+                        <span class="law-footer-time">9 ص - 9 م</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">السبت</span>
+                        <span class="law-footer-time">8 ص - 10 م</span>
+                    </div>
+                    <div class="law-footer-hours-row">
+                        <span class="law-footer-day">الأحد</span>
+                        <span class="law-footer-time">مغلق</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Copyright -->
+    <div class="law-footer-bottom">
+        © حقوق الطبع والنشر SALKETBI.COM 2025. صمم وطور بواسطة <a href="https://www.volgatigris.com/"
+            class="law-footer-copyright-link">فولجا تايجرس</a>
+    </div>
+
+
+</body>
+
+</html>
